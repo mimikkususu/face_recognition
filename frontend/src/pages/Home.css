@@ -1,0 +1,18 @@
+.container {
+  text-align: center;
+  margin-top: 80px;
+}
+
+.title {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.button {
+  display: block;
+  width: 300px;
+  padding: 20px;
+  margin: 20px auto;
+  font-size: 20px;
+  cursor: pointer;
+}

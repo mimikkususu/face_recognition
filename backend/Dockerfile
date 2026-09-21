@@ -7,7 +7,10 @@ RUN npm install
 
 COPY . .
 
-EXPOSE 3000
+# TypeScript をビルド
+RUN npm run build
 
-CMD ["node", "src/app.js"]
+EXPOSE 3001
 
+# dist/app.js を実行
+CMD ["node", "dist/app.js"]
