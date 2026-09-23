@@ -88,6 +88,7 @@ export default function FaceExit() {
     });
 
     const data = await res.json();
+    console.log(data)
 
     if (!res.ok) {
       setMessage(data.error || "退出認証に失敗しました。");

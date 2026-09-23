@@ -95,6 +95,7 @@ export default function EnterFaceRecognition() {
     });
 
     const data = await res.json();
+    console.log(data)
 
     if (!res.ok) {
       setMessage(data.error || "認証に失敗しました。");

@@ -1,10 +1,12 @@
 version: '3'
+
 services:
   backend:
-    build: .
+    build:
+      context: .
     image: face-backend
     container_name: face-backend
     ports:
       - "3001:3001"
     volumes:
-      - ./employees.json:/app/employees.json
+      - ./data:/app/data

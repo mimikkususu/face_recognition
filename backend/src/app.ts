@@ -13,6 +13,7 @@ app.use("/api", exitRouter);
 app.use("/api", enterRouter);
 app.use("/api", employeesRouter);
 
+
 app.get("/", (req, res) => {
   res.send("Backend is running");
 });
